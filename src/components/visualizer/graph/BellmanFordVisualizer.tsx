@@ -151,7 +151,7 @@ export const BellmanFordVisualizer: React.FC<BellmanFordVisualizerProps> = ({ st
               shortestPathToDestination &&
               shortestPathToDestination.length > 1 &&
               shortestPathToDestination.some(
-                (nId, i, arr) => arr[i] === e.from && arr[i + 1] === e.to
+                (_, i, arr) => arr[i] === e.from && arr[i + 1] === e.to
               );
 
             let strokeColor = '#374151';
