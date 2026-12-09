@@ -382,9 +382,8 @@ currently implemented.
 
 ## License
 
-No license file was present in the supplied project source. If you
-intend to make the project open source, add a `LICENSE` file and select
-a license before inviting reuse or redistribution.
+MIT license file was present in the supplied project source. If you
+intend to use this project for non commercial purpose, you can use as per your wish.
 
 ------------------------------------------------------------------------
 
